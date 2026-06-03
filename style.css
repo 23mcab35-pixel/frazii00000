@@ -1,0 +1,47 @@
+body{
+font-family:Arial,sans-serif;
+}
+
+.top-bar{
+background:#20351f;
+color:white;
+text-align:center;
+padding:10px;
+font-weight:600;
+}
+
+.logo{
+font-size:32px;
+font-weight:bold;
+}
+
+.hero{
+background:#f3f2f8;
+padding:100px 0;
+}
+
+.hero h1{
+font-size:70px;
+font-family:serif;
+}
+
+.card{
+border:none;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+height:300px;
+object-fit:cover;
+}
+
+footer{
+background:#111;
+color:white;
+padding:40px;
+margin-top:50px;
+}
